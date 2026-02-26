@@ -1,0 +1,30 @@
+{
+    "incomes": [
+        {
+            "amount": 5000.0,
+            "source": "salary"
+        },
+        {
+            "amount": 7000.0,
+            "source": "wages"
+        },
+        {
+            "amount": 8000.0,
+            "source": "mother"
+        }
+    ],
+    "expenses": [
+        {
+            "amount": 70000.0,
+            "category": "house rent"
+        },
+        {
+            "amount": 50000.0,
+            "category": "car"
+        },
+        {
+            "amount": 80000.0,
+            "category": "car"
+        }
+    ]
+}
